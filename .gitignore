@@ -6,3 +6,5 @@ error.log
 pytest-error.txt
 kubectl
 minikube
+.vscode/
+*.log
