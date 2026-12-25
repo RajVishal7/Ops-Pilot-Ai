@@ -8,3 +8,6 @@ kubectl
 minikube
 .vscode/
 *.log
+*.py[cod]
+mlflow.db
+mlruns/
